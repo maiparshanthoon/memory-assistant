@@ -1,0 +1,6 @@
+{
+  "name": "Memory Assistant",
+  "description": "An AI-powered personal memory assistant to organize notes, audio, tasks, and search using Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

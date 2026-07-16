@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Mind Frame / Memory Chip -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M34,26 C30,26 26,30 26,34 L26,74 C26,78 30,82 34,82 L74,82 C78,82 82,78 82,74 L82,34 C82,30 78,26 74,26 Z" />
+        
+    <!-- Central AI Mind Spark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,38 L56.5,46.5 L65,49 L56.5,51.5 L54,60 L51.5,51.5 L43,49 L51.5,46.5 Z" />
+        
+    <!-- Secondary AI Glow Sparks -->
+    <path
+        android:fillColor="#D3E3FD"
+        android:pathData="M66,58 C66,56 68,54 70,54 C68,54 66,52 66,50 C66,52 64,54 62,54 C64,54 66,56 66,58 Z" />
+
+    <path
+        android:fillColor="#D3E3FD"
+        android:pathData="M40,64 C40,62 42,60 44,60 C42,60 40,58 40,58 C40,58 38,60 36,60 C38,60 40,62 40,64 Z" />
+
+    <!-- Connecting Memory Nodes / Circuit Lines -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D3E3FD"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,54 L44,54 M74,44 L66,44 M54,60 L54,74" />
+</vector>
